@@ -1,6 +1,6 @@
 # YongQi Li
 
-电子科技大学本硕，关注 **具身智能、移动机器人、智能驾驶与多模态检索问答**。在六轴机械臂上部署电梯按钮操作策略，在 Isaac Sim 中开发双臂操作任务，并在机场无人清扫车上完成感知、规划与控制集成。持续向机器人与科学计算开源项目贡献修复。
+电子科技大学本硕，关注 **具身智能、移动机器人、智能驾驶**。在六轴机械臂上部署电梯按钮操作策略，在 Isaac Sim 中开发双臂操作任务，并在机场无人清扫车上完成感知、规划与控制集成。持续向机器人与科学计算开源项目贡献修复。
 
 [在线简历](https://doribelove.github.io/) · [可打印简历](https://doribelove.github.io/resume/) · [项目图文与视频](https://doribelove.github.io/projects/) · [联系邮箱](mailto:doribelove@gmail.com)
 
