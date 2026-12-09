@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://doribelove.github.io/">作品集</a> ·
   <a href="https://doribelove.github.io/resume/">简历</a> ·
+  <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">下载 PDF 简历</a> ·
   <a href="mailto:doribelove@gmail.com">doribelove@gmail.com</a>
 </p>
 
