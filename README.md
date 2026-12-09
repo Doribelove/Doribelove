@@ -22,7 +22,7 @@
 <td width="50%" valign="top">
 <h4>BRIGHT · 双臂真机操作</h4>
 <p>在具亮计划黑客松中，用 WALL-X 驱动双臂，将方巾连续对折两次后放入收纳框，并把混放的红蓝积木按颜色分碗。</p>
-<p><a href="https://github.com/Doribelove/Bright-xr#readme">实机演示与源码</a></p>
+<p><a href="https://doribelove.github.io/projects/#bright">折巾与积木分拣演示</a> · <a href="https://github.com/Doribelove/Bright-xr">项目源码</a></p>
 </td>
 </tr>
 <tr>
@@ -35,6 +35,18 @@
 <h4>双臂魔方机器人</h4>
 <p>四路相机识别六面 54 个色块，将 Two-Phase 解法转换为双腕转动和夹爪换手动作。7 秒完成识别、求解与实体复原，获中国高校智能机器人创意大赛国家级二等奖。</p>
 <p><a href="https://doribelove.github.io/projects/#cube-tests">实机复原</a> · <a href="https://github.com/Doribelove/robot_mofang">控制源码</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h4>三层全局路径规划器 · ROS 2 / Nav2</h4>
+<p>从地图拓扑中选择通道，用增量 D* 搜索参考路径，再用三次 B 样条优化曲线。10 张地图、100 个固定任务各运行三轮，297 次规划精确匹配目标位姿，另 3 次满足终点容差。</p>
+<p><a href="https://doribelove.github.io/#experiments">实验结果</a> · <a href="https://github.com/Doribelove/pudu_robot_ws">规划器源码</a></p>
+</td>
+<td valign="top">
+<h4>PiPER · 六轴机械臂操作电梯按钮</h4>
+<p>团队在机器人端侧部署视觉语言动作模型，结合主相机、腕部相机与关节反馈控制机械臂。在候梯厅按下呼梯键、点亮指示灯，进入轿厢后调整末端姿态并按下楼层键。</p>
+<p><a href="https://doribelove.github.io/projects/#piper">项目介绍</a> · <a href="https://github.com/Doribelove/robot_arm-main">控制源码</a></p>
 </td>
 </tr>
 </table>
@@ -59,8 +71,6 @@
 
 ### 更多机器人作品
 
-- **三层全局路径规划器** · 在 ROS 2 / Nav2 中依次完成通道选择、增量 D* 路径更新和 B 样条平滑。10 张地图上运行 300 次，297 次精确到达，另 3 次在设定的位姿容差内到达。[源码](https://github.com/Doribelove/pudu_robot_ws) · [实验结果](https://doribelove.github.io/#experiments)
-- **PiPER 六轴机械臂** · 团队在端侧部署视觉语言动作模型，控制机械臂在候梯厅按呼梯键、进入轿厢后按楼层键。[控制源码](https://github.com/Doribelove/robot_arm-main)
 - **WALL-OSS-0.5 双臂仿真** · 在 Isaac Sim 中控制 EX001 双臂完成 USB 插接，插入 9.56 mm，松手后保持插接 3.20 秒。[仿真源码与录像](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)
 
 [多旋翼无人机与视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索问答](https://doribelove.github.io/projects/#huawei)
