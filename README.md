@@ -16,13 +16,14 @@
 <tr>
 <td width="50%" valign="top">
 <h4>净途智行 · 机场无人清扫车</h4>
-<p>我负责整车系统集成，用地平线 J6M 和 Jetson AGX 接通定位、避障和清扫执行。在机坪与滑行道的四个时段测试中，完成 24 次异物回收、12 次避障。</p>
+<p>我负责整车系统集成，在地平线 J6M 和 Jetson AGX 上部署多源定位、异物识别与覆盖规划，让清扫车在机场机坪与滑行道自主避障、回收异物。</p>
 <p><a href="https://doribelove.github.io/projects/#autolabor-field">机场实测与回放</a> · <a href="https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws">车端源码</a></p>
 </td>
 <td width="50%" valign="top">
 <h4>BRIGHT · 双臂真机操作</h4>
-<p>在具亮计划黑客松中，用 WALL-X 驱动双臂，将方巾连续对折两次后放入收纳框，并把混放的红蓝积木按颜色分碗。</p>
-<p><a href="https://doribelove.github.io/projects/#bright">折巾与积木分拣演示</a> · <a href="https://github.com/Doribelove/Bright-xr">项目源码</a></p>
+<p><strong>实机</strong> · 在具亮计划黑客松上，团队用 WALL-X 驱动双臂折叠方巾并放入收纳框，把混放的积木按颜色分碗。</p>
+<p><strong>仿真</strong> · 将 WALL-OSS-0.5 接入 Isaac Sim 中的 EX001 双臂，开发推理接口与任务控制器，控制双臂协同对准并插接 USB。</p>
+<p><a href="https://doribelove.github.io/projects/#bright">实机演示</a> · <a href="https://github.com/Doribelove/Bright-xr">实机源码</a> · <a href="https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim">仿真源码与录像</a></p>
 </td>
 </tr>
 <tr>
@@ -33,19 +34,19 @@
 </td>
 <td valign="top">
 <h4>双臂魔方机器人</h4>
-<p>四路相机识别六面 54 个色块，将 Two-Phase 解法转换为双腕转动和夹爪换手动作。7 秒完成识别、求解与实体复原，获中国高校智能机器人创意大赛国家级二等奖。</p>
+<p>用多视角相机识别魔方状态，将 Two-Phase 求解步骤转换为双腕转动与夹爪换手动作，驱动双臂复原魔方。项目获中国高校智能机器人创意大赛国家级二等奖。</p>
 <p><a href="https://doribelove.github.io/projects/#cube-tests">实机复原</a> · <a href="https://github.com/Doribelove/robot_mofang">控制源码</a></p>
 </td>
 </tr>
 <tr>
 <td valign="top">
 <h4>三层全局路径规划器 · ROS 2 / Nav2</h4>
-<p>从地图拓扑中选择通道，用增量 D* 搜索参考路径，再用三次 B 样条优化曲线。10 张地图、100 个固定任务各运行三轮，297 次规划精确匹配目标位姿，另 3 次满足终点容差。</p>
-<p><a href="https://doribelove.github.io/#experiments">实验结果</a> · <a href="https://github.com/Doribelove/pudu_robot_ws">规划器源码</a></p>
+<p>根据地图拓扑选择通道，用增量 D* 更新参考路径，再用三次 B 样条优化曲线，为移动机器人生成满足车体通行和转弯约束的全局路径。</p>
+<p><a href="https://doribelove.github.io/projects/#layered-planner">分层规划图解</a> · <a href="https://github.com/Doribelove/pudu_robot_ws">规划器源码</a></p>
 </td>
 <td valign="top">
 <h4>PiPER · 六轴机械臂操作电梯按钮</h4>
-<p>团队在机器人端侧部署视觉语言动作模型，结合主相机、腕部相机与关节反馈控制机械臂。在候梯厅按下呼梯键、点亮指示灯，进入轿厢后调整末端姿态并按下楼层键。</p>
+<p>团队在机器人端侧部署视觉语言动作模型，用主相机、腕部相机和关节反馈引导机械臂，在候梯厅按下呼梯键，在轿厢内调整姿态并按下楼层键。</p>
 <p><a href="https://doribelove.github.io/projects/#piper">项目介绍</a> · <a href="https://github.com/Doribelove/robot_arm-main">控制源码</a></p>
 </td>
 </tr>
@@ -59,7 +60,7 @@
 
 | 合并日期 | 改动 |
 | --- | --- |
-| 2026-11-30 | 修复 rosdep 校验误报。依赖规则改为 `null` 时，按 YAML 键定位变更，避免误查相邻软件包。新增 10 个回归测试用例。[#55228](https://github.com/ros/rosdistro/pull/55228) |
+| 2026-11-30 | 修复 rosdep 校验误报。依赖规则改为 `null` 时，按 YAML 键定位变更，避免误查相邻软件包。[#55228](https://github.com/ros/rosdistro/pull/55228) |
 | 2026-11-16 | 将 `igo_nav2_controller` 登记到 ROS 2 Jazzy 源码索引，可从 ROS Index 找到控制器及对应源码分支。[#55324](https://github.com/ros/rosdistro/pull/55324) |
 | 2026-11-11 | 为 Robot Raconteur 的 C++ 开发库、Companion 库和 Python 绑定添加 rosdep 键，支持从 Debian 和 Ubuntu 安装原生软件包。[#55230](https://github.com/ros/rosdistro/pull/55230) |
 
@@ -69,9 +70,7 @@
 
 ---
 
-### 更多机器人作品
-
-- **WALL-OSS-0.5 双臂仿真** · 在 Isaac Sim 中控制 EX001 双臂完成 USB 插接，插入 9.56 mm，松手后保持插接 3.20 秒。[仿真源码与录像](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)
+### 更多作品
 
 [多旋翼无人机与视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索问答](https://doribelove.github.io/projects/#huawei)
 
