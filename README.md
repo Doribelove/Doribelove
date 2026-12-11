@@ -1,4 +1,9 @@
-<h1 align="center">YongQi Li</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-intro-static.svg">
+    <img src="./assets/profile-intro.svg" width="100%" alt="YongQi Li · 机场无人车导航、双臂操作与 ROS 2 控制器">
+  </picture>
+</h1>
 <p align="center"><strong>机器人导航与具身智能</strong> · 电子科技大学硕士在读</p>
 <p align="center">
   <a href="https://doribelove.github.io/">作品集</a> ·
