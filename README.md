@@ -11,9 +11,6 @@
   <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">下载 PDF 简历</a> ·
   <a href="mailto:doribelove@gmail.com">doribelove@gmail.com</a>
 </p>
-
-我为移动机器人开发路径规划与控制算法，带队把无人清扫车开上机场机坪，也在双臂机器人上做折叠、分拣和魔方复原。日常使用 C++、Python、ROS 2 和 Nav2。
-
 ---
 
 ### 代表项目
