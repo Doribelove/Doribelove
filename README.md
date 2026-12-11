@@ -78,4 +78,5 @@
 ### 论文
 
 - **SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments** · IROS 2026，合著。[论文与实机演示](https://sites.google.com/view/sderifornavigation)
+- **A Deep Feature-Based Visual-Inertial Odometry Method for Texture-Degraded Scenes** · ICUS 2026，合著。[论文 DOI](https://doi.org/10.1109/ICUS70319.2026.11800892)
 - **通航机场动态环境下无人车路径规划方法** · 《系统工程与电子技术》已录用，第一作者。[作者稿 PDF](https://doribelove.github.io/papers/ssee-2026-1172-author-manuscript.pdf)
