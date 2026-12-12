@@ -1,18 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 104" width="900" height="104" role="img" aria-labelledby="title">
   <title id="title">YongQi Li · Robotics</title>
   <defs>
+    <clipPath id="frame"><rect width="900" height="104" rx="10"/></clipPath>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#11141b"/>
+      <stop offset=".55" stop-color="#161e2e"/>
+      <stop offset="1" stop-color="#20263b"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".75" cy="1.12" r=".38" gradientTransform="translate(0 -2.24) scale(1 3)">
+      <stop stop-color="#85aaf0" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7390de" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frost" x1=".15" y1="0" x2=".58" y2="1">
+      <stop stop-color="#dceaff" stop-opacity=".58"/>
+      <stop offset=".6" stop-color="#87b8ff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#9ac7ff" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="lilac" x1=".55" y1="1" x2=".35" y2="0">
+      <stop stop-color="#c8c2ff" stop-opacity=".56"/>
+      <stop offset=".64" stop-color="#a4a1ff" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#98afff" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".4" y2="1">
+      <stop stop-color="#f0f7ff" stop-opacity=".8"/>
+      <stop offset=".48" stop-color="#bed7ff" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#cbd5ff" stop-opacity=".48"/>
+    </linearGradient>
     <linearGradient id="fade">
-      <stop stop-color="#b4bbc4" stop-opacity="0"/>
-      <stop offset=".24" stop-color="#b4bbc4"/>
-      <stop offset="1" stop-color="#b4bbc4" stop-opacity=".64"/>
+      <stop stop-color="#e1edff" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#e1edff"/>
+      <stop offset="1" stop-color="#e1edff" stop-opacity=".64"/>
     </linearGradient>
     <path id="route" pathLength="100" d="M449 77 C515 77 513 26 601 29 S695 80 767 63 S845 11 938 11"/>
   </defs>
-  <rect width="900" height="104" rx="7" fill="#15171a"/>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="104" fill="url(#ink)"/>
+    <rect width="900" height="104" fill="url(#halo)"/>
+    <g transform="skewX(-31)" stroke="url(#edge)" stroke-width=".8">
+      <rect x="534" y="-55" width="146" height="139" rx="15" fill="url(#frost)" opacity=".48"/>
+      <rect x="601" y="20" width="152" height="120" rx="14" fill="url(#frost)" opacity=".66"/>
+      <rect x="679" y="-45" width="158" height="117" rx="14" fill="url(#lilac)" opacity=".64"/>
+      <rect x="752" y="41" width="134" height="118" rx="15" fill="url(#lilac)" opacity=".68"/>
+      <rect x="829" y="-62" width="165" height="144" rx="15" fill="url(#frost)" opacity=".85"/>
+    </g>
+  </g>
   <text x="32" y="70" fill="#faf9f6" font-family="Georgia, 'Times New Roman', serif" font-size="60" letter-spacing="-1.6" textLength="251" lengthAdjust="spacingAndGlyphs">YongQi Li</text>
-  <path d="M303 35 V69" stroke="#66696f"/>
-  <text x="324" y="58" fill="#e0e2e6" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="18" letter-spacing="2.7" textLength="114" lengthAdjust="spacingAndGlyphs">ROBOTICS</text>
-  <g fill="none" stroke="url(#fade)" stroke-width="1">
+  <path d="M303 35 V69" stroke="#666e7f"/>
+  <text x="324" y="58" fill="#c4d5ef" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="18" letter-spacing="2.7" textLength="114" lengthAdjust="spacingAndGlyphs">ROBOTICS</text>
+  <g fill="none" stroke="url(#fade)" stroke-width=".85">
     <path opacity="0.24" d="M449 63 C515 63 513 54 601 5.2 S695 120.6 767 95.2 S845 -35.9 938 -35.9"/>
     <path opacity="0.30" d="M449 65 C515 65 513 50 601 8.6 S695 114.8 767 90.6 S845 -29.2 938 -29.2"/>
     <path opacity="0.35" d="M449 67 C515 67 513 46 601 12 S695 109 767 86 S845 -22.5 938 -22.5"/>
@@ -29,9 +64,9 @@
     <path opacity="0.24" d="M449 91 C515 91 513 -2 601 52.8 S695 39.4 767 30.8 S845 57.9 938 57.9"/>
   </g>
   <g fill="none" stroke-linecap="round">
-    <use href="#route" stroke="url(#fade)" stroke-width="1.8"/>
+    <use href="#route" stroke="url(#fade)" stroke-width="1.6"/>
   </g>
-  <g fill="#15171a" stroke="#eeefef" stroke-width="1.7">
+  <g fill="#263550" stroke="#eeefef" stroke-width="1.7">
     <circle cx="601" cy="29" r="4"/>
     <circle cx="767" cy="63" r="4"/>
   </g>
