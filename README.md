@@ -12,9 +12,9 @@
 
 ## 代表项目<picture><img align="right" src="./assets/projects.svg" width="54%" height="26" alt=""></picture>
 
-<picture><source media="(max-width: 780px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车**　[实测](https://doribelove.github.io/projects/#autolabor-field) · [源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws)<br>带队集成多源定位、异物识别和覆盖规划，让清扫车在机坪与滑行道自主避障、回收异物。
+<picture><source media="(max-width: 780px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车**　[实测](https://doribelove.github.io/projects/#autolabor-field) · [源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws)<br>获 **地平线挑战杯国家级一等奖**。带队集成多源定位、异物识别与覆盖规划，在机坪和滑行道实现自主避障与异物回收。<br>在室内走廊和校园道路联调导航，为[厂区、地下车库和商场](https://doribelove.github.io/projects/#demo-scenes)规划清扫路线。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/arms.svg 2x"><img align="left" src="./assets/arms.svg" alt=""></picture> **BRIGHT · 双臂操作**　[实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)<br>团队用 WALL-X 控制双臂[折叠方巾、分拣积木](https://doribelove.github.io/projects/#bright)。我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
+<picture><source media="(max-width: 780px)" srcset="./assets/arms.svg 2x"><img align="left" src="./assets/arms.svg" alt=""></picture> **BRIGHT · 双臂操作**　[实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)<br>「被爱的多莉.exe」队获 **具亮计划全球具身智能黑客松三等奖**。我们用 WALL-X 驱动双臂[折叠方巾、按颜色分拣积木](https://doribelove.github.io/projects/#bright)。<br>我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
 
 <picture><source media="(max-width: 780px)" srcset="./assets/steering.svg 2x"><img align="left" src="./assets/steering.svg" alt=""></picture> **IGO · 阿克曼底盘控制**　[ROS Index](https://index.ros.org/p/igo_nav2_controller/) · [源码](https://github.com/Doribelove/IGO_planner/tree/ros2-jazzy)<br>开发阿克曼底盘的局部规划器与控制器，Nav2 插件已收录于 ROS 2 Jazzy 源码索引。
 
