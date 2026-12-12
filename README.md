@@ -6,25 +6,25 @@
 </p>
 
 <p align="center">
-  <strong>机器人导航与双臂操作</strong> · 电子科技大学硕士在读<br>
+  <strong>机器人导航与双臂操作</strong> · 电子科技大学硕士生<br>
   <a href="https://doribelove.github.io/">作品集</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/resume/">在线简历</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">PDF 下载</a> &nbsp; / &nbsp; <a href="mailto:doribelove@gmail.com">邮箱</a>
 </p>
 
 ## 代表项目<picture><img align="right" src="./assets/projects.svg" width="54%" height="26" alt=""></picture>
 
-<picture><source media="(max-width: 780px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车**　[实测](https://doribelove.github.io/projects/#autolabor-field) · [源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws)<br>获 **地平线挑战杯国家级一等奖**。带队集成多源定位、异物识别与覆盖规划，在机坪和滑行道实现自主避障与异物回收。<br>在室内走廊和校园道路联调导航，为[厂区、地下车库和商场](https://doribelove.github.io/projects/#demo-scenes)规划清扫路线。
+<picture><source media="(max-width: 1180px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车**　[实测](https://doribelove.github.io/projects/#autolabor-field "带队集成多源定位、异物识别和覆盖规划，完成机场实车测试") · [源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws)　<kbd>地平线挑战杯国家级一等奖</kbd><br>带队在机坪和滑行道实现自主避障与异物回收，在走廊和校园道路联调导航，为[厂区、地下车库和商场](https://doribelove.github.io/projects/#demo-scenes)规划清扫路线。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/arms.svg 2x"><img align="left" src="./assets/arms.svg" alt=""></picture> **BRIGHT · 双臂操作**　[实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)<br>「被爱的多莉.exe」队获 **具亮计划全球具身智能黑客松三等奖**。我们用 WALL-X 驱动双臂[折叠方巾、按颜色分拣积木](https://doribelove.github.io/projects/#bright)。<br>我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
+<picture><source media="(max-width: 1180px)" srcset="./assets/arms.svg 2x"><img align="left" src="./assets/arms.svg" alt=""></picture> **BRIGHT · 双臂操作** [实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)　<kbd>具亮计划全球具身智能黑客松三等奖 · 被爱的多莉.exe</kbd><br>团队用 WALL-X 驱动双臂[折叠方巾、按颜色分拣积木](https://doribelove.github.io/projects/#bright)。我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/steering.svg 2x"><img align="left" src="./assets/steering.svg" alt=""></picture> **IGO · 阿克曼底盘控制**　[ROS Index](https://index.ros.org/p/igo_nav2_controller/) · [源码](https://github.com/Doribelove/IGO_planner/tree/ros2-jazzy)<br>开发阿克曼底盘的局部规划器与控制器，Nav2 插件已收录于 ROS 2 Jazzy 源码索引。
+<picture><source media="(max-width: 1180px)" srcset="./assets/steering.svg 2x"><img align="left" src="./assets/steering.svg" alt=""></picture> **IGO · 阿克曼底盘控制**　[ROS Index](https://index.ros.org/p/igo_nav2_controller/) · [源码](https://github.com/Doribelove/IGO_planner/tree/ros2-jazzy)<br>开发阿克曼底盘的局部规划器与控制器，Nav2 插件已收录于 ROS 2 Jazzy 源码索引。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/cube.svg 2x"><img align="left" src="./assets/cube.svg" alt=""></picture> **双臂魔方机器人**　[实机复原](https://doribelove.github.io/projects/#cube-tests) · [源码](https://github.com/Doribelove/robot_mofang)<br>四路相机读色，双腕协同复原魔方。获中国高校智能机器人创意大赛国家级二等奖。
+<picture><source media="(max-width: 1180px)" srcset="./assets/cube.svg 2x"><img align="left" src="./assets/cube.svg" alt=""></picture> **双臂魔方机器人**　[实机复原](https://doribelove.github.io/projects/#cube-tests) · [源码](https://github.com/Doribelove/robot_mofang)　<kbd>中国高校智能机器人创意大赛国家级二等奖</kbd><br>四路相机识别六面颜色，双臂按 Two-Phase 求解结果换手、转腕，复原魔方。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/path.svg 2x"><img align="left" src="./assets/path.svg" alt=""></picture> **Nav2 · 三层全局路径规划**　[规划图解](https://doribelove.github.io/projects/#layered-planner) · [源码](https://github.com/Doribelove/pudu_robot_ws)<br>按地图拓扑选路，用增量 D* 绕开受阻通道，再用三次 B 样条平滑路径。
+<picture><source media="(max-width: 1180px)" srcset="./assets/path.svg 2x"><img align="left" src="./assets/path.svg" alt=""></picture> **Nav2 · 三层全局路径规划**　[图解](https://doribelove.github.io/projects/#layered-planner) · [源码](https://github.com/Doribelove/pudu_robot_ws)<br>按地图拓扑选路，用增量 D* 绕开受阻通道，再用三次 B 样条平滑路径。
 
-<picture><source media="(max-width: 780px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
+<picture><source media="(max-width: 1180px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
 
-更多　[无人机视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
+更多 [无人机视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
 
 ## 开源贡献<picture><img align="right" src="./assets/opensource.svg" width="54%" height="26" alt=""></picture>
 
