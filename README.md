@@ -1,82 +1,53 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-intro-static.svg">
-    <img src="./assets/profile-intro.svg" width="100%" alt="YongQi Li · 机场无人车导航、双臂操作与 ROS 2 控制器">
+    <img src="./assets/profile-intro.svg" width="100%" alt="YongQi Li · Robotics">
   </picture>
-</h1>
-<p align="center"><strong>机器人导航与具身智能</strong> · 电子科技大学硕士在读</p>
-<p align="center">
-  <a href="https://doribelove.github.io/">作品集</a> ·
-  <a href="https://doribelove.github.io/resume/">简历</a> ·
-  <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">下载 PDF 简历</a> ·
-  <a href="mailto:doribelove@gmail.com">doribelove@gmail.com</a>
 </p>
-### 代表项目
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4>净途智行 · 机场无人清扫车</h4>
-<p>我负责整车系统集成，在地平线 J6M 和 Jetson AGX 上部署多源定位、异物识别与覆盖规划，让清扫车在机场机坪与滑行道自主避障、回收异物。</p>
-<p><a href="https://doribelove.github.io/projects/#autolabor-field">机场实测与回放</a> · <a href="https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws">车端源码</a></p>
-</td>
-<td width="50%" valign="top">
-<h4>BRIGHT · 双臂真机操作</h4>
-<p><strong>实机</strong> · 在具亮计划黑客松上，团队用 WALL-X 驱动双臂折叠方巾并放入收纳框，把混放的积木按颜色分碗。</p>
-<p><strong>仿真</strong> · 将 WALL-OSS-0.5 接入 Isaac Sim 中的 EX001 双臂，开发推理接口与任务控制器，控制双臂协同对准并插接 USB。</p>
-<p><a href="https://doribelove.github.io/projects/#bright">实机演示</a> · <a href="https://github.com/Doribelove/Bright-xr">实机源码</a> · <a href="https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim">仿真源码与录像</a></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h4>IGO · 阿克曼底盘局部规划与控制</h4>
-<p>为阿克曼转向底盘开发局部规划器与控制器，支持 ROS 1 Noetic 和 ROS 2 Jazzy。Jazzy 版接入 Nav2，已收录至 ROS 官方源码索引。</p>
-<p><a href="https://github.com/Doribelove/IGO_planner/tree/ros2-jazzy">Nav2 控制器源码</a> · <a href="https://index.ros.org/p/igo_nav2_controller/">ROS Index</a></p>
-</td>
-<td valign="top">
-<h4>双臂魔方机器人</h4>
-<p>用多视角相机识别魔方状态，将 Two-Phase 求解步骤转换为双腕转动与夹爪换手动作，驱动双臂复原魔方。项目获中国高校智能机器人创意大赛国家级二等奖。</p>
-<p><a href="https://doribelove.github.io/projects/#cube-tests">实机复原</a> · <a href="https://github.com/Doribelove/robot_mofang">控制源码</a></p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h4>三层全局路径规划器 · ROS 2 / Nav2</h4>
-<p>根据地图拓扑选择通道，用增量 D* 更新参考路径，再用三次 B 样条优化曲线，为移动机器人生成满足车体通行和转弯约束的全局路径。</p>
-<p><a href="https://doribelove.github.io/projects/#layered-planner">分层规划图解</a> · <a href="https://github.com/Doribelove/pudu_robot_ws">规划器源码</a></p>
-</td>
-<td valign="top">
-<h4>PiPER · 六轴机械臂操作电梯按钮</h4>
-<p>团队在机器人端侧部署视觉语言动作模型，用主相机、腕部相机和关节反馈引导机械臂，在候梯厅按下呼梯键，在轿厢内调整姿态并按下楼层键。</p>
-<p><a href="https://doribelove.github.io/projects/#piper">项目介绍</a> · <a href="https://github.com/Doribelove/robot_arm-main">控制源码</a></p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <strong>机器人导航与双臂操作</strong> · 电子科技大学硕士在读<br>
+  <a href="https://doribelove.github.io/">作品集</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/resume/">在线简历</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">PDF 下载</a> &nbsp; / &nbsp; <a href="mailto:doribelove@gmail.com">邮箱</a>
+</p>
 
----
+## 代表项目
 
-### ROS 开源贡献
+**净途智行 · 机场无人清扫车**　[实测](https://doribelove.github.io/projects/#autolabor-field) · [源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws)<br>带队集成多源定位、异物识别和覆盖规划，让清扫车在机坪与滑行道自主避障、回收异物。
 
-截至 2026 年 12 月 9 日，我在 **ros/rosdistro** 提交的 **6 个 PR 已合并**。
+**BRIGHT · 双臂操作**　[实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)<br>团队用 WALL-X 控制双臂[折叠方巾、分拣积木](https://doribelove.github.io/projects/#bright)。我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
 
-| 合并日期 | 改动 |
-| --- | --- |
-| 2026-11-30 | 修复 rosdep 校验误报。依赖规则改为 `null` 时，按 YAML 键定位变更，避免误查相邻软件包。[#55228](https://github.com/ros/rosdistro/pull/55228) |
-| 2026-11-16 | 将 `igo_nav2_controller` 登记到 ROS 2 Jazzy 源码索引，可从 ROS Index 找到控制器及对应源码分支。[#55324](https://github.com/ros/rosdistro/pull/55324) |
-| 2026-11-11 | 为 Robot Raconteur 的 C++ 开发库、Companion 库和 Python 绑定添加 rosdep 键，支持从 Debian 和 Ubuntu 安装原生软件包。[#55230](https://github.com/ros/rosdistro/pull/55230) |
+**IGO · 阿克曼底盘控制**　[ROS Index](https://index.ros.org/p/igo_nav2_controller/) · [源码](https://github.com/Doribelove/IGO_planner/tree/ros2-jazzy)<br>开发阿克曼底盘的局部规划器与控制器，Nav2 插件已收录于 ROS 2 Jazzy 源码索引。
 
-**进行中** · 为 OSQP 的 Python 绑定补充构建依赖，添加 `pybind11` 与 `setuptools-scm` 的跨平台 rosdep 映射。[#55567](https://github.com/ros/rosdistro/pull/55567)
+**双臂魔方机器人**　[实机复原](https://doribelove.github.io/projects/#cube-tests) · [源码](https://github.com/Doribelove/robot_mofang)<br>四路相机读色，双腕协同复原魔方。获中国高校智能机器人创意大赛国家级二等奖。
 
-[ROS 的 6 个已合并 PR](https://github.com/ros/rosdistro/pulls?q=is%3Apr+is%3Amerged+author%3ADoribelove) · [全部上游贡献 · 14 个仓库，39 个已合并 PR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ADoribelove+-user%3ADoribelove&type=pullrequests)
+**Nav2 · 三层全局路径规划**　[规划图解](https://doribelove.github.io/projects/#layered-planner) · [源码](https://github.com/Doribelove/pudu_robot_ws)<br>按地图拓扑选路，用增量 D* 绕开受阻通道，再用三次 B 样条平滑路径。
 
----
+**PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
 
-### 更多作品
+更多　[无人机视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
 
-[多旋翼无人机与视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索问答](https://doribelove.github.io/projects/#huawei)
+## 开源贡献
 
-### 论文
+[**39** 个 PR](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ADoribelove+-user%3ADoribelove&type=pullrequests) 已合入 **14** 个上游仓库，含 [**6** 个 ROS PR](https://github.com/ros/rosdistro/pulls?q=is%3Apr+is%3Amerged+author%3ADoribelove)。
 
-- **SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments** · IROS 2026，合著。[论文与实机演示](https://sites.google.com/view/sderifornavigation)
-- **A Deep Feature-Based Visual-Inertial Odometry Method for Texture-Degraded Scenes** · ICUS 2026，合著。[论文 DOI](https://doi.org/10.1109/ICUS70319.2026.11800892)
-- **通航机场动态环境下无人车路径规划方法** · 《系统工程与电子技术》已录用，第一作者。[作者稿 PDF](https://doribelove.github.io/papers/ssee-2026-1172-author-manuscript.pdf)
+- [#55228](https://github.com/ros/rosdistro/pull/55228)　按 YAML 键定位 `null` 规则变更，修复 rosdep 误查相邻依赖的问题。
+- [#55324](https://github.com/ros/rosdistro/pull/55324)　将 `igo_nav2_controller` 登记到 ROS 2 Jazzy 源码索引。
+- [#55230](https://github.com/ros/rosdistro/pull/55230)　为 Robot Raconteur 的 C++ 库和 Python 绑定添加 rosdep 规则。
+
+<details>
+<summary>更多 ros/rosdistro 贡献</summary>
+
+- [#55229](https://github.com/ros/rosdistro/pull/55229)　让 backoff 和 fasteners 优先使用 Debian、Ubuntu 原生包。
+- [#55231](https://github.com/ros/rosdistro/pull/55231)　补充 RHEL 二进制包核验指南，更新 PR 模板。
+- [#55197](https://github.com/ros/rosdistro/pull/55197)　让 flake8-black 默认使用 Debian、Ubuntu 原生包。
+- [#55567](https://github.com/ros/rosdistro/pull/55567)　为 OSQP 的 Python 绑定补充构建依赖映射（开放中）。
+
+</details>
+
+## 论文
+
+[**通航机场动态环境下无人车路径规划方法**](https://doribelove.github.io/papers/ssee-2026-1172-author-manuscript.pdf)<br>《系统工程与电子技术》 · 第一作者，已录用
+
+[**SDERI · 动态环境自主导航**](https://sites.google.com/view/sderifornavigation "SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments")<br>IROS 2026 · 合著
+
+[**弱纹理场景下的深度特征视觉惯性里程计**](https://doi.org/10.1109/ICUS70319.2026.11800892 "A Deep Feature-Based Visual-Inertial Odometry Method for Texture-Degraded Scenes")<br>ICUS 2026 · 合著
