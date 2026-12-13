@@ -20,7 +20,7 @@
 
 <picture><source media="(max-width: 1180px)" srcset="./assets/cube.svg 2x"><img align="left" src="./assets/cube.svg" alt=""></picture> **双臂魔方机器人**　[实机复原](https://doribelove.github.io/projects/#cube-tests) · [源码](https://github.com/Doribelove/robot_mofang)　<picture><img src="./assets/label-cube.svg" align="absmiddle" alt="中国高校智能机器人创意大赛国家级二等奖"></picture><br>四路相机识别六面颜色，双臂按 Two-Phase 求解结果换手、转腕，复原魔方。
 
-<picture><source media="(max-width: 1180px)" srcset="./assets/path.svg 2x"><img align="left" src="./assets/path.svg" alt=""></picture> **Nav2 · 三层全局路径规划**　[图解](https://doribelove.github.io/projects/#layered-planner) · [源码](https://github.com/Doribelove/pudu_robot_ws)<br>按地图拓扑选路，用增量 D* 绕开受阻通道，再用三次 B 样条平滑路径。
+<picture><source media="(max-width: 1180px)" srcset="./assets/path.svg 2x"><img align="left" src="./assets/path.svg" alt=""></picture> **Nav2 · 超大规模地图三层全局路径规划** <picture><img src="./assets/label-map.svg" align="absmiddle" alt="＞20 万平方米"></picture>　[图解](https://doribelove.github.io/projects/#layered-planner) · [源码](https://github.com/Doribelove/pudu_robot_ws)<br>按地图拓扑选路，用增量 D* 绕开受阻通道，再用三次 B 样条平滑路径。
 
 <picture><source media="(max-width: 1180px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
 
