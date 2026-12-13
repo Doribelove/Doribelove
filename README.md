@@ -7,6 +7,10 @@
 
 <p align="center">
   <strong>机器人导航与双臂操作</strong> · 电子科技大学硕士生<br>
+  <sub>敢想敢做 · 高效执行 · 长期主义 · 沉稳坚韧 · 真诚可靠 · 持续精进</sub>
+</p>
+
+<p align="center">
   <a href="https://doribelove.github.io/">作品集</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/resume/">在线简历</a> &nbsp; / &nbsp; <a href="https://doribelove.github.io/YongQi-Li-Robotics-Resume.pdf">PDF 下载</a> &nbsp; / &nbsp; <a href="mailto:doribelove@gmail.com">邮箱</a>
 </p>
 
