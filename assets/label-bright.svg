@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="22" viewBox="0 0 336 22" role="img" aria-labelledby="title">
+  <title id="title">具亮计划全球具身智能黑客松三等奖 · 被爱的多莉.exe</title>
+  <style>
+    :root { color: #974926; }
+    .base { fill: #fff; }
+    text { fill: #374358; font: 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .rank { fill: currentColor; font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f1ac8c; }
+      .base { fill: #0d1117; }
+      text { fill: #d1d9e4; }
+    }
+  </style>
+  <rect class="base" width="336" height="22" rx="6" opacity=".93"/>
+  <rect x=".5" y=".5" width="335" height="21" rx="6" fill="#e9956a" fill-opacity=".10" stroke="#e9956a" stroke-opacity=".2"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3">
+    <circle cx="14" cy="9.2" r="4.7"/>
+    <path d="m11 13-1.1 5.2 4.1-2 4.1 2-1.1-5.2"/>
+    <circle cx="14" cy="9.2" r="1.35" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="26" y="15.5" textLength="156" lengthAdjust="spacingAndGlyphs">具亮计划全球具身智能黑客松</text>
+  <text class="rank" x="192" y="15.5" textLength="37" lengthAdjust="spacingAndGlyphs">三等奖</text>
+  <path d="M238 6v10" stroke="#e9956a" stroke-opacity=".48"/>
+  <text x="247" y="15.5" textLength="80" lengthAdjust="spacingAndGlyphs">被爱的多莉.exe</text>
+</svg>
