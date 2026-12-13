@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>机器人导航与双臂操作</strong> · 电子科技大学硕士生<br>
-  <sub>敢想敢做 · 高效执行 · 长期主义 · 沉稳坚韧 · 真诚可靠 · 持续精进</sub>
+  <strong>敢想敢做 · 高效执行 · 长期主义 · 沉稳坚韧 · 真诚可靠 · 持续精进</strong>
 </p>
 
 <p align="center">
