@@ -27,7 +27,9 @@
 
 <picture><source media="(max-width: 1180px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
 
-更多 [无人机视觉抓取](https://doribelove.github.io/projects/#drone) · [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
+<picture><source media="(max-width: 1180px)" srcset="./assets/drone.svg 2x"><img align="left" src="./assets/drone.svg" alt=""></picture> **无人机视觉抓取**　[项目](https://doribelove.github.io/projects/#drone) · [试飞](https://doribelove.github.io/projects/#drone-field) · [仿真](https://doribelove.github.io/projects/#drone-simulation) · [夹爪模型](https://doribelove.github.io/projects/#drone-gripper)　<picture><img src="./assets/label-drone.svg" align="absmiddle" alt="四川省未来飞行器大赛一等奖 · 翱翔计划优秀A结项"></picture><br>带队在四旋翼上部署 YOLOv8 和 EGO-Planner，通过视觉伺服对准目标，控制夹爪抓取并定点投放。
+
+更多 [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
 
 ## 开源贡献<picture><img align="right" src="./assets/opensource.svg" width="54%" height="26" alt=""></picture>
 
