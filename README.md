@@ -25,11 +25,11 @@
 
 <picture><source media="(max-width: 1180px)" srcset="./assets/path.svg 2x"><img align="left" src="./assets/path.svg" alt=""></picture> **Nav2 · 超大规模地图三层全局路径规划** <picture><img src="./assets/label-map.svg" align="absmiddle" alt="＞20 万平方米"></picture>　[规划视频](https://doribelove.github.io/projects/#p6-video) · [图解](https://doribelove.github.io/projects/#layered-planner) · [路径对照](https://doribelove.github.io/garage-b/) · [源码与地图](https://github.com/Doribelove/pudu_robot_ws)<br>用拓扑选路、增量 D* 与 B 样条优化生成路径。双区模拟地库 20 组任务三轮精确通过 60/60，规划耗时中位数 0.692 秒。
 
-<picture><source media="(max-width: 1180px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
-
 <picture><source media="(max-width: 1180px)" srcset="./assets/drone.svg 2x"><img align="left" src="./assets/drone.svg" alt=""></picture> **无人机视觉抓取**　[项目](https://doribelove.github.io/projects/#drone) · [试飞](https://doribelove.github.io/projects/#drone-field) · [仿真](https://doribelove.github.io/projects/#drone-simulation) · [夹爪模型](https://doribelove.github.io/projects/#drone-gripper)　<picture><img src="./assets/label-drone.svg" align="absmiddle" alt="四川省未来飞行器大赛一等奖 · 翱翔计划优秀A结项"></picture><br>带队在四旋翼上部署 YOLOv8 和 EGO-Planner，通过视觉伺服对准目标，控制夹爪抓取并定点投放。
 
-更多 [华为存储杯多模态检索](https://doribelove.github.io/projects/#huawei)
+<picture><source media="(max-width: 1180px)" srcset="./assets/huawei.svg 2x"><img align="left" src="./assets/huawei.svg" alt=""></picture> **华为存储杯 · 多模态检索**　[项目](https://doribelove.github.io/projects/#huawei) · [实车回放](https://doribelove.github.io/projects/#huawei-vehicle) · [源码](https://github.com/Doribelove/huawei-storage-cup-mrag)　<picture><img src="./assets/label-huawei.svg" align="absmiddle" alt="华为AI+致远班二等奖"></picture><br>从 PDF 的文本、表格和图像中检索并重排证据，用 Qwen3-VL-8B 生成回答并标出原文出处。
+
+<picture><source media="(max-width: 1180px)" srcset="./assets/piper.svg 2x"><img align="left" src="./assets/piper.svg" alt=""></picture> **PiPER · 六轴机械臂**　[项目介绍](https://doribelove.github.io/projects/#piper) · [源码](https://github.com/Doribelove/robot_arm-main)<br>团队在端侧部署 VLA，用双相机和关节反馈引导机械臂按下呼梯键与楼层键。
 
 ## 开源贡献<picture><img align="right" src="./assets/opensource.svg" width="54%" height="26" alt=""></picture>
 
