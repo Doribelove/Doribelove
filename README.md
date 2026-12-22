@@ -56,3 +56,10 @@
 [**SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments**](https://sites.google.com/view/sderifornavigation)<br>IROS 2026 · 第二作者（不计通讯作者）
 
 [**A Deep Feature-Based Visual-Inertial Odometry Method for Texture-Degraded Scenes**](https://doi.org/10.1109/ICUS70319.2026.11800892)<br>ICUS 2026 · 第四作者（不计通讯作者）
+
+## 专利<picture><img align="right" src="./assets/patents.svg" width="54%" height="26" alt=""></picture>
+
+[**一种动态场景下融合动目标信息的环境表征方法**](https://patents.google.com/patent/CN121883581A/zh "CN121883581A · 2026-04-17") · 共同作者<br>
+[**基于子目标生成分层强化学习的动态环境自主导航方法及系统**](https://patents.google.com/patent/CN121956519A/zh "CN121956519A · 2026-05-01") · 共同作者<br>
+[**一种面向几何退化场景的强度辅助激光定位方法及系统**](https://patents.google.com/patent/CN122860429A/zh "CN122860429A · 2026-10-02") · 共同作者<br>
+[**一种面向特征稀疏场景的视觉惯性定位方法及系统**](https://patents.google.com/patent/CN123292596A/zh "CN123292596A · 2026-12-15") · 共同作者
