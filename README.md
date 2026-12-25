@@ -43,9 +43,7 @@
 ## 论文<picture><img align="right" src="./assets/papers.svg" width="54%" height="26" alt=""></picture>
 
 [**通航机场动态环境下无人车路径规划方法**](https://doribelove.github.io/papers/ssee-2026-1172-author-manuscript.pdf)<br>《系统工程与电子技术》 · 第一作者，已录用
-
 [**SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments**](https://sites.google.com/view/sderifornavigation)<br>IROS 2026 · 第二作者（不计通讯作者）
-
 [**A Deep Feature-Based Visual-Inertial Odometry Method for Texture-Degraded Scenes**](https://doi.org/10.1109/ICUS70319.2026.11800892)<br>ICUS 2026 · 第四作者（不计通讯作者）
 
 ## 专利<picture><img align="right" src="./assets/patents.svg" width="54%" height="26" alt=""></picture>
