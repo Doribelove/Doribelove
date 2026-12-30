@@ -15,7 +15,7 @@
 
 ## 代表项目<picture><img align="right" src="./assets/projects.svg" width="54%" height="26" alt=""></picture>
 
-<picture><source media="(max-width: 1180px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车** [实测](https://doribelove.github.io/projects/#autolabor-field "带队集成多源定位、异物识别和覆盖规划，完成机场实车测试")·[源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws "J6M + AGX 车端源码")·[下载](https://github.com/Doribelove/autolabor-robot-nav/releases "v1.0、v2.0、v3.0 独立下载")　<picture><img src="./assets/label-airport.svg" align="absmiddle" alt="机器人领域揭榜挂帅挑战杯国家级一等奖 · 队长"></picture><br>带队在机坪和滑行道实现自主避障与异物回收，在走廊和校园道路联调导航，为[厂区、地下车库和商场](https://doribelove.github.io/projects/#demo-scenes)规划清扫路线。
+<picture><source media="(max-width: 1180px)" srcset="./assets/runway.svg 2x"><img align="left" src="./assets/runway.svg" alt=""></picture> **净途智行 · 机场无人清扫车** [实测](https://doribelove.github.io/projects/#autolabor-field "带队集成多源定位、异物识别和覆盖规划，完成机场实车测试")·[源码](https://github.com/Doribelove/autolabor-robot-nav/tree/robot_j6m_ws "J6M + AGX 车端源码")·[下载](https://github.com/Doribelove/autolabor-robot-nav/releases "v1.0、v2.0、v3.0 独立下载")·[数据论文](https://darxiv.nbsdc.cn/detail?id=2122576278312808448&s=true "机场机坪场景数据集")　<picture><img src="./assets/label-airport.svg" align="absmiddle" alt="机器人领域揭榜挂帅挑战杯国家级一等奖 · 队长"></picture><br>带队在机坪和滑行道实现自主避障与异物回收，在走廊和校园道路联调导航，为[厂区、地下车库和商场](https://doribelove.github.io/projects/#demo-scenes)规划清扫路线。
 
 <picture><source media="(max-width: 1180px)" srcset="./assets/arms.svg 2x"><img align="left" src="./assets/arms.svg" alt=""></picture> **BRIGHT · 双臂操作** [实机源码](https://github.com/Doribelove/Bright-xr) · [仿真源码](https://github.com/Doribelove/wall-x/tree/main/examples/isaac_sim)　<picture><img src="./assets/label-bright.svg" align="absmiddle" alt="具亮计划全球具身智能黑客松三等奖 · 队长 · 被爱的多莉.exe"></picture><br>团队用 WALL-X 驱动双臂[折叠方巾、按颜色分拣积木](https://doribelove.github.io/projects/#bright)。我在 Isaac Sim 中接入 WALL-OSS-0.5，实现[双臂插接 USB](https://doribelove.github.io/projects/#wall-x)。
 
@@ -33,9 +33,10 @@
 
 ## 开源贡献<picture><img align="right" src="./assets/opensource.svg" width="54%" height="26" alt=""></picture>
 
-[**41** 个已合并 PR](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ADoribelove+-user%3ADoribelove&type=pullrequests) · **14** 个上游仓库 · [**8** 个 ROS PR](https://github.com/ros/rosdistro/pulls?q=is%3Apr+is%3Amerged+author%3ADoribelove "ros/rosdistro 已合并贡献")
+[**42** 个已合并 PR](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ADoribelove+-user%3ADoribelove&type=pullrequests) · **14** 个上游仓库 · [**9** 个 ROS PR](https://github.com/ros/rosdistro/pulls?q=is%3Apr+is%3Amerged+author%3ADoribelove "ros/rosdistro 已合并贡献")
 
-- **ros/rosdistro**　[#55567](https://github.com/ros/rosdistro/pull/55567) 补齐 OSQP 的 Python 构建依赖映射 · [#55228](https://github.com/ros/rosdistro/pull/55228) 修复 `null` 规则变更引起的相邻包误检。
+- **ros/rosdistro**　[#56493](https://github.com/ros/rosdistro/pull/56493) 修正 NixOS 的 7 项 Python 依赖映射 · [#55228](https://github.com/ros/rosdistro/pull/55228) 修复 `null` 规则变更引起的相邻包误检。
+- **ROS 发行与依赖**　[#56212](https://github.com/ros/rosdistro/pull/56212) 将 IGO 控制器发布到 ROS 2 Jazzy · [#55567](https://github.com/ros/rosdistro/pull/55567) 补齐 OSQP 的 Python 构建依赖映射。
 - **Robotics Toolbox**　[#669](https://github.com/petercorke/robotics-toolbox-python/pull/669) 修复逆解将移动关节位移当作角度处理的错误。
 - **Gymnasium**　[#1692](https://github.com/Farama-Foundation/Gymnasium/pull/1692) 回合提前结束时，用当前跳帧周期的有效帧生成观测。
 - **GitHub Spec Kit**　[#4726](https://github.com/github/spec-kit/pull/4726) 支持查询扩展历史版本，按版本安装并校验下载包。
@@ -43,6 +44,8 @@
 ## 论文<picture><img align="right" src="./assets/papers.svg" width="54%" height="26" alt=""></picture>
 
 [**通航机场动态环境下无人车路径规划方法**](https://doribelove.github.io/papers/ssee-2026-1172-author-manuscript.pdf)<br>《系统工程与电子技术》 · 第一作者，已录用
+
+[**机场机坪场景数据集**](https://darxiv.nbsdc.cn/detail?id=2122576278312808448&s=true "CSTR:16666.36.nbsdc.darxiv.B94W1KnC")<br>国家基础学科公共科学数据中心 · 数据论文预印本 · 第一作者 · 2026.12.28 · V1.0
 
 [**SDERI: Autonomous Navigation with Safe Subgoal Distributions and Exploration-Replanning Index in Dynamic Environments**](https://sites.google.com/view/sderifornavigation)<br>IROS 2026 · 第二作者（不计通讯作者）
 
